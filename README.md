@@ -1,71 +1,75 @@
-# Getting Started with Create React App
+# 📰 News Application (React)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## 📌 Project Overview
+The News Application is a responsive web application built using React.js that fetches and displays the latest news articles based on selected categories. The application dynamically updates content using an external news API and presents news in a clean, card-based layout.
 
-## Available Scripts
+This project demonstrates the use of React hooks, API integration, and component-based architecture.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🚀 Features
+- 🔄 Fetches real-time news using NewsAPI
+- 🗂 Category-based news filtering (General, Technology, Sports, Health, Science)
+- 📰 Displays news articles in a responsive grid layout
+- 🔗 Clickable news cards open full articles in a new browser tab
+- 🖼 Fallback image and description handling
+- ⚡ Dynamic UI updates using React state and effects
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🛠 Tech Stack
+- Frontend: React.js, JavaScript, HTML, CSS
+- API: NewsAPI
+- Concepts Used:
+  - React Hooks (useState, useEffect)
+  - Props and component reusability
+  - Conditional rendering
+  - Fetch API
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 📂 Project Structure
+src/
+│── components/
+│ ├── News.js
+│ ├── NewsItem.js
+│
+│── App.js
+│── App.css
+│── index.js
 
-### `npm run build`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## ⚙️ How It Works
+1. The application stores the selected news category in state.
+2. When the category changes, useEffect triggers an API call.
+3. The fetched news articles are stored in state.
+4. Articles are rendered dynamically using the NewsItem component.
+5. Clicking on a news card opens the full article in a new browser tab.
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## ▶️ How to Run the Project
+```bash
+npm install
+npm start
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+📈 Learning Outcomes
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Learned how to integrate third-party APIs in React
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Gained experience with React hooks and state management
 
-## Learn More
+Built reusable and modular UI components
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Improved understanding of asynchronous data handling
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+👩‍💻 Author
 
-### Code Splitting
+LIMITHA D
+Prefinal-year student | React & JavaScript Developer
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-"# Newsapi" 
+📄 License
+This project is created for educational purposes.
